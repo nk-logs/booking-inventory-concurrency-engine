@@ -14,7 +14,7 @@ This repository starts with a deliberately naive check-then-insert booking path.
 ## Build and run
 
 ```bash
-mvn test
+mvn install
 mvn -pl api spring-boot:run
 ```
 
